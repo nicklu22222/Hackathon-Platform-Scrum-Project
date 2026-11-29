@@ -1,0 +1,47 @@
+# Daily Stand Up Meeting
+
+<div align="center">
+  <img width="128" height="128" alt="backlog" <img width="128" height="128" alt="backlog" src="../etc/meeting.png" />
+  <br><br>
+</div>
+
+- Document the outcomes of your Daily Stand Up meetings conducted to track the progress of Sprint 1 for the project.  
+- Refer to Stand_Up_Meeting_Guide.md under the Guides folder for guidance on how to document this section. An example is shown.
+- You can reuse formatting and sections from the guidance for documenting this section
+
+## Stand-up Log
+### 📅 Date: 2026-09-01 (Sprint 1)
+| **Team Member** | **Completed Since Last Stand-up** | **Planned Before Next Stand-up** | **Blockers / Issues** | **Significant Actions / Follow-ups** |
+|---|---|---|---|---|
+| @AKHMAD JAMALUDDIN AL HUSAINI | Reading Product Backlog Guide and finish Product Backlog | Develop frontend of our project based on User Story 5 and 6 | Not familiar with WordPress | None |
+| @Xiangpeng Lai | Reading Sprint Backlog Guide and finish Sprint Backlog | Developing backend for our project  | Not familiar with WordPress | None |
+| @Yonghao Xu | Reading Communication Plan Guide and Risk Management Guide, and lead the team to discuss Communication Plan and Risk Management | Develop database for our project | Not familiar with WordPress | None |
+| @Vicky Lin | Reading Communication Plan Guide and Risk Management Guide, and lead the team to discuss Role & Responsibily and Spring Planning | Develop frontend of our project based on User Story 2 and 3 | Not familiar with WordPress | None |
+| @Nick Lu | Reading initiation guide and communication plan | Develop frontend of our project based on User Story 1, 4 and 7 | Not familiar with WordPress | None |
+
+### 📅 Date: 2026-09-08 (Sprint 1)
+| **Team Member** | **Completed Since Last Stand-up**                                                                                           | **Planned Before Next Stand-up** | **Blockers / Issues** | **Significant Actions / Follow-ups** |
+|---|-----------------------------------------------------------------------------------------------------------------------------|---|---|---|
+| @AKHMAD JAMALUDDIN AL HUSAINI | Create snippet to restrict registration if not login yet                                                                    | Finish remaining US04 (Event registration) | Button for registration not appeared yet | Analysis in progress ~09/14 |
+| @Xiangpeng Lai | Completed the development of the event filter and search page                                                               | Delete irrelevant pages and link the various pages together | Competing deadlines | Reallocate tasks based on the current situation |
+| @Yonghao Xu | Complete configure Eventin Plugin, setup fields for event details                                                           | 1. Test event creation, edition, validation and unauthorised access<br> 2. Role premission to create/edit events | Registration button not appear after event created | None |
+| @Vicky Lin | Explored and familiarised with WordPress system usage                                                                       | Start implementing new assigned task | Assigned task cannot proceed until dependent page (US-2, US-4) is completed | Task reassigned after stand-up to unblock progress |
+| @Nick LU | Demonstrated sign-up and login using organiser and participant test accounts; email and password authentication was working | Create suitable Organiser and Participant user groups, assign minimum required permissions, and test login redirection and role-based access | Default WordPress roles do not match the required project roles; both test accounts currently have subscriber-level permissions | Investigate and configure custom roles and permissions, then coordinate integration with the remaining pages |
+
+### 📅 Date: 2026-09-15 (Sprint 1)
+| **Team Member** | **Completed Since Last Stand-up** | **Planned Before Next Stand-up** | **Blockers / Issues** | **Significant Actions / Follow-ups** |
+|---|---|---|---|---|
+| @AKHMAD JAMALUDDIN AL HUSAINI   | Finish all US4 and child ticket | Analysis issue | Randomly generate user if register using random emali | Fix to make can only register with current registered email |
+| @Xiangpeng Lai                   | Complete the editing and redirection of the quick-access bar at the top of the webpage. | Achieve permission isolation between different users. | None | Track outstanding tasks and issue resolution, and assign documentation tasks. |
+| @Yonghao Xu                     |  Demonstrate Eventin plugin function such event creation, event booking, attendee managemnt | QA testing for all user cases and report issue/bugs to team | None | Report any issue/bugs as early as possible to team before end of sprint |
+| @Vicky Lin                      | Completed the development of US-6 interactive Venue Map page and updated the Roles & Responsibility.md | Write the documents needed for Sprint 2 | None     | Remind team members to finish their part of documents and review them after completed |
+| @Nick LU                        | Resolved the role-mapping and permission conflicts between the Participant and Customer roles, and between the Hackathon Manager and Organiser roles. Verified that participants are restricted from organiser-only features while managers/organisers retain event and attendee management permissions. | Perform final end-to-end regression testing for login, logout, dashboard visibility, event management, attendee management and registration using each role, and document the final role configuration. | None | Update the Sprint Backlog, role-permission documentation and Defect Log, and ensure the final role names are used consistently across the website and project artefacts. |
+
+### 📅 Date: 2026-09-19 (Sprint 1)
+| **Team Member**               | **Completed Since Last Stand-up**                                                                                                                                                                                                   | **Planned Before Next Stand-up**                                                                                                     | **Blockers / Issues** | **Significant Actions / Follow-ups**                                                              |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------|---------------------------------------------------------------------------------------------------|
+| @AKHMAD JAMALUDDIN AL HUSAINI | Fixed issue can register event with random email                                                                                                                                                                                    | Establish burndown chart document, Prepare intro and closing viveo demonstration, Review and approve product result as product owner | None                  | None                                                                                              |
+| @Xiangpeng Lai                | Fixed legacy issues regarding role permission isolation.                                                                                                                                                                            | Check all files and record a demonstration video.                                                                                    | None                  | None                                                                                              |
+| @Yonghao Xu                   | 1. QA test cases have been created<br/> 2. The initial QA testing results have been reported to the team, and the team has been asked to resolve the issues and implement the necessary fixes or updates identified during testing. | 1. Update QA testing result after necessary fixes or updates is done.<br/> 2. Record showcase video for US2,5,7                      | None                  | Editing all team member video into one complete video                                             |       
+| @Vicky Lin                    | Finalized sprint retrospective document, and reviewed all documents needed in sprint 1.                                                                                                                                             | Make the showcase video for US-6.                                                                                                    | None                  | Finish the video before 6PM on Sunday                                                             |
+| @Nick LU                      | Resolved the role-mapping and permission conflicts between the Participant and Customer roles, and between the Hackathon Manager and Organiser roles.                                                                               | Record and introduce the User Story 01 video for the final demonstration.                                                            | None                  | Prepare the User Story 01 video recording and ensure the relevant user flow is clearly explained. |
